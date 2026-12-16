@@ -1,0 +1,18 @@
+.project_content {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project_grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project_img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+}
