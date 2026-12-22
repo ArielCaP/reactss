@@ -14,7 +14,7 @@ const Footer = () => {
                     <a href="#" className="fab fa-github"></a>
                     <a href="#" className="fab fa-whatsapp"></a>
                 </div>
-                <p className="footer__copy">Derechos reservados &copy; ByronTosh</p>
+                <p className="footer__copy">Derechos reservados &copy; ArielCaP</p>
             </div>
 
             <figure className="footer__img">
