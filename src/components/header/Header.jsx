@@ -1,6 +1,6 @@
 import { SquareMenu, X } from "lucide-react";
 import { useState } from "react";
-import Main from "../main/Main"
+import Main from "../Main/Main"
 import "./Header.css"
 import { Link } from "react-router";
 const Header = () => {
